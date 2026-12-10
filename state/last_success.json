@@ -1,25 +1,21 @@
 {
  "version": 1,
  "filterVersion": 5,
- "date": "2026-12-09",
- "runAt": "2026-12-09T00:55:32.699Z",
+ "date": "2026-12-10",
+ "runAt": "2026-12-10T01:07:31.792Z",
  "mode": "normal",
- "total": 385,
- "added": 16,
- "expired": 27,
- "soldOut": 83,
+ "total": 376,
+ "added": 9,
+ "expired": 18,
+ "soldOut": 84,
  "filter": {
-  "input": 3694,
-  "kept": 1739,
+  "input": 3685,
+  "kept": 1732,
   "category": 1749,
-  "name": 104,
-  "msize": 102
+  "name": 105,
+  "msize": 99
  },
  "history": [
-  {
-   "date": "2026-11-26",
-   "total": 320
-  },
   {
    "date": "2026-11-27",
    "total": 387
@@ -71,6 +67,10 @@
   {
    "date": "2026-12-09",
    "total": 385
+  },
+  {
+   "date": "2026-12-10",
+   "total": 376
   }
  ]
 }
